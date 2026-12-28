@@ -1,0 +1,87 @@
+{
+  "rows": 548,
+  "stores": 137,
+  "means": {
+    "1": 58.099,
+    "2": 47.329,
+    "3": 55.364
+  },
+  "contrasts": {
+    "1 minus 2": {
+      "markets": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "stores": 89,
+      "difference": 9.777,
+      "bootstrap_95": [
+        8.848,
+        10.686
+      ],
+      "permutation_p": 0.0001,
+      "drop_one_range": [
+        9.237,
+        10.018
+      ],
+      "holm_p": 0.0003
+    },
+    "1 minus 3": {
+      "markets": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "stores": 90,
+      "difference": 4.975,
+      "bootstrap_95": [
+        4.026,
+        5.917
+      ],
+      "permutation_p": 0.0001,
+      "drop_one_range": [
+        4.75,
+        5.372
+      ],
+      "holm_p": 0.0003
+    },
+    "2 minus 3": {
+      "markets": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "stores": 89,
+      "difference": -4.56,
+      "bootstrap_95": [
+        -5.669,
+        -3.462
+      ],
+      "permutation_p": 0.0001,
+      "drop_one_range": [
+        -4.786,
+        -4.364
+      ],
+      "holm_p": 0.0003
+    }
+  }
+}
